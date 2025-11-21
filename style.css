@@ -1,0 +1,113 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin:0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: 'Poppins',sans-serif;
+    color:#2B2B2B;}
+
+#navbar{
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    padding: 1rem 6rem;
+    box-shadow: 0 4px 16px rgba(94, 78, 62, 0.35);
+    background-color:#F5F2E8 !important;
+}
+#button{
+    background: #000000;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.nav-item{
+    padding-left: 20px;
+    padding-right: 10px;
+}
+.navbar .navbar-brand{
+    font-size: 25px;
+    font-weight: 800;
+    color: #1A1A1A !important;
+}
+#navbarScroll a{
+    color: #0a0a0a;
+    border-bottom: 2px transparent;
+}
+
+#navbarScroll a:hover {
+    border-bottom: 2px solid #A19889;
+    color: #A19889;
+}
+section{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center
+    ;
+}
+/* home */
+#homes{
+    background-image:  url(img2/papelería\ fav.jpeg);
+    background-size: cover;
+    background-position: center;
+    flex-direction: column;
+}
+#homes h1{
+    font-size: 100px;
+    color:#000000;
+    letter-spacing: 3px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-shadow: 0px 1px 0px #383737,
+    
+}
+#homes p{
+color:rgb(122, 119, 119);
+font-size: 20px;
+}
+#homes .input-group{
+width: 40%;
+height: 45px;
+}
+.signin{
+    background-color: #000000 !important;
+
+color: #c6c2c2 !important;
+box-shadow: 2px 4px 5px rgba(0,0,0,.3);}
+#about{
+    background: linear-gradient(to right, #a0998c 0%, #c8c1b4 50%, #e4dfd6 100%);
+
+}
+.imga{
+    width:80%;
+    height:auto;
+    border-radius: 20px;
+}
+#box1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.abt{
+    padding-bottom: 10px;
+}
+.card{
+    padding-bottom: 10px;
+    margin-bottom: 45px;
+}
+.con{
+    padding: 25px;
+}
+.money{
+    color: #5b5b5b;
+    font-size: 14px;
+    margin-left: 2px;
+}
+#footer{
+    background: #F5F2E8 !important;
+}
